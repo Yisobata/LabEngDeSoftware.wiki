@@ -1,3 +1,0 @@
-Time
-
-Jornada de Ideação
