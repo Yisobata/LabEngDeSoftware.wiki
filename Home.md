@@ -1,3 +1,4 @@
 # Time
 
 # Jornada de Ideação
+Link: [Miro Jornada de Ideação](https://miro.com/welcomeonboard/azZYU2VIRkptMHMyc21YQVlHTWVOMkw1TXZKbm53cC90Q0tCbzFuMWUvY0FOU0hQOFVsK0d0cWsralRBaWUvY2pPdFlocERueWlENllHMm9DL3ozRXorU21Mb3N1djJQdXhsTUVKWVgraXRYM3lHRjFZNGh2MjRSZE93dmR2TDhyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=141880327017)
