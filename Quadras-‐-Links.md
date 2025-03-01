@@ -1,10 +1,13 @@
 # Time
 Nome: Gabriel Shihao Chen Yin 
 RA: 10408981
+
 Nome: Enrico Najjar Galdeano
 RA: 10402924
+
 Nome: Luiz felipe Isobata Yoshiassu
 RA: 10310450
+
 Nome: Victor Seixas Locateli
 RA: 10364921
 
