@@ -1,5 +1,12 @@
 # Time
-Gabriel Shihao Chen Yin 10408981
+Nome: Gabriel Shihao Chen Yin 
+RA: 10408981
+Nome: Enrico Najjar Galdeano
+RA: 10402924
+Nome: Luiz felipe Isobata Yoshiassu
+RA: 10310450
+Nome: Victor Seixas Locateli
+RA: 10364921
 
 Link: [Miro Meet the Team](https://miro.com/welcomeonboard/MjZpaHlYMXUvWWVNK2xRNmhCaWM2a3RMenlOdHgyUTFlZlBHZzJibThTSWFxNUF4Ylh0c1FHZjIyNEZ0L2JtUnBYZTVaV3JraVZwL1J6dXJVVG11UUQrU21Mb3N1djJQdXhsTUVKWVgraXRISlVkOXpFZHFaSnJPd0ZCN0pWREhyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=630350019715)
 
