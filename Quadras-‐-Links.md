@@ -18,3 +18,24 @@ Link: [Miro Jornada de Ideação](https://miro.com/welcomeonboard/azZYU2VIRkptMH
 
 # Vídeo
 Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
+
+# Arquitetura
+## Cenário de Negócio
+### Diagrama de caso de uso
+![image](https://github.com/user-attachments/assets/88cb8c4e-7c9d-42c2-9547-332602e733f0)
+### Estórias do usuário
+## Visão Lógica
+### Diagrama de classes
+![image](https://github.com/user-attachments/assets/60a2f219-7415-4a4a-b370-366192e81bab)
+### Diagrama de estados
+## Visão de processos
+### Diagrama de sequência
+![image](https://github.com/user-attachments/assets/b6ae49ba-7ea7-424f-8091-b415171aa0f5)
+### Diagrama de comunicação
+### Diagrama de atividades
+![image](https://github.com/user-attachments/assets/4b57f5aa-8b64-4e91-b41b-a15cc847c8ec)
+## Visão de Desenvolvimento
+### Diagrama de pacotes
+### Diagrama de componentes
+## Visão Física
+### Diagrama de deployment
