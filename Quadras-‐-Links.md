@@ -24,6 +24,10 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de caso de uso
 ![image](https://github.com/user-attachments/assets/88cb8c4e-7c9d-42c2-9547-332602e733f0)
 ### Estórias do usuário
+* Como jogador de tênis, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
+* Como um jogador de futebol, eu quero filtrar quadras por tipo de piso e disponibilidade de horários, para que eu possa encontrar a quadra ideal para meu jogo
+* Como um proprietário de quadra, eu quero cadastra a minha quadra, fornecendo informações como localização, tipo de esporte e preço, para que eu possa disponibilizá-la para locação.
+* Como um administrador, eu quero monitorar as avaliações e comentários dos usuários, para que eu possa identificar e resolver problemas.
 ## Visão Lógica
 ### Diagrama de classes
 ![image](https://github.com/user-attachments/assets/60a2f219-7415-4a4a-b370-366192e81bab)
