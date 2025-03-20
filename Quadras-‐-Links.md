@@ -38,6 +38,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de sequência
 ![image](https://github.com/user-attachments/assets/b6ae49ba-7ea7-424f-8091-b415171aa0f5)
 ### Diagrama de comunicação
+![image](https://github.com/user-attachments/assets/0e841e42-6b40-4db2-8972-8fb17f772ed9)
 ### Diagrama de atividades
 ![image](https://github.com/user-attachments/assets/4b57f5aa-8b64-4e91-b41b-a15cc847c8ec)
 ## Visão de Desenvolvimento
