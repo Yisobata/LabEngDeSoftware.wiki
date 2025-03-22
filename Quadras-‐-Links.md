@@ -45,7 +45,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de pacotes
 ![image](https://github.com/user-attachments/assets/9995440c-115a-49a0-ac68-139e0b9650f9)
 ### Diagrama de componentes
-![image](https://github.com/user-attachments/assets/8049323c-f551-4514-b77a-57b936c595e4)
+![image](https://github.com/user-attachments/assets/48f3f0dd-9cec-4ac7-8ac8-7e72dca3e22d)
+
 
 *Diagrama de componentes do sistema de reserva*
 
