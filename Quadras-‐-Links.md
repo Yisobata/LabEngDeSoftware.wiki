@@ -50,10 +50,6 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 *Diagrama de componentes do sistema de reserva*
 
-![image](https://github.com/user-attachments/assets/4f16827b-c662-4eda-884c-fee4c4e061ef)
-
-*Diagrama de componentes do sistema de Usuário*
-
 ![image](https://github.com/user-attachments/assets/282bdeba-afc9-4a63-a032-b0b07f43358f)
 
 *Diagrama de componentes do sistema de Matchmaking (Encontrar uma partida)*
