@@ -43,6 +43,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/4b57f5aa-8b64-4e91-b41b-a15cc847c8ec)
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes
+![image](https://github.com/user-attachments/assets/9995440c-115a-49a0-ac68-139e0b9650f9)
 ### Diagrama de componentes
 ## Visão Física
 ### Diagrama de deployment
