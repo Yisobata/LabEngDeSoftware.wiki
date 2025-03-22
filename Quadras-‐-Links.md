@@ -48,5 +48,10 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/8049323c-f551-4514-b77a-57b936c595e4)
 
 *Diagrama de componentes do sistema de reserva*
+
+![image](https://github.com/user-attachments/assets/4f16827b-c662-4eda-884c-fee4c4e061ef)
+
+*Diagrama de componentes do sistema de Usuário*
+
 ## Visão Física
 ### Diagrama de deployment
