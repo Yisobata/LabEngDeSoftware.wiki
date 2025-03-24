@@ -40,7 +40,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de comunicação
 ![image](https://github.com/user-attachments/assets/0e841e42-6b40-4db2-8972-8fb17f772ed9)
 ### Diagrama de atividades
-![image](https://github.com/user-attachments/assets/4b57f5aa-8b64-4e91-b41b-a15cc847c8ec)
+![image](https://github.com/user-attachments/assets/d80de307-6d5b-4d76-bedb-582b27ebdc64)
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes
 ![image](https://github.com/user-attachments/assets/9995440c-115a-49a0-ac68-139e0b9650f9)
