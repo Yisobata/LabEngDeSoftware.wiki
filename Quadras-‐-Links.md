@@ -36,7 +36,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/c7faedc3-c0a1-49ca-a80c-f0cfd0b865b6)
 ## Visão de processos
 ### Diagrama de sequência
-![image](https://github.com/user-attachments/assets/b6ae49ba-7ea7-424f-8091-b415171aa0f5)
+![image](https://github.com/user-attachments/assets/837d6c5b-6eda-46ff-b7a7-de022613ee65)
 ### Diagrama de comunicação
 ![image](https://github.com/user-attachments/assets/0e841e42-6b40-4db2-8972-8fb17f772ed9)
 ### Diagrama de atividades
