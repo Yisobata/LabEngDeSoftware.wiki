@@ -22,9 +22,10 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 # Arquitetura
 ## Cenário de Negócio
 ### Diagrama de caso de uso
-![image](https://github.com/user-attachments/assets/88cb8c4e-7c9d-42c2-9547-332602e733f0)
+![WhatsApp Image 2025-04-03 at 19 45 18](https://github.com/user-attachments/assets/2bd7d979-6ab1-4c11-84d2-64e031cd7ebb)
 ### Estórias do usuário
-* Como jogador de tênis, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
+* Como jo
+gador de tênis, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
 * Como um jogador de futebol, eu quero filtrar quadras por tipo de piso e disponibilidade de horários, para que eu possa encontrar a quadra ideal para meu jogo
 * Como um proprietário de quadra, eu quero cadastra a minha quadra, fornecendo informações como localização, tipo de esporte e preço, para que eu possa disponibilizá-la para locação.
 * Como um administrador, eu quero monitorar as avaliações e comentários dos usuários, para que eu possa identificar e resolver problemas.
