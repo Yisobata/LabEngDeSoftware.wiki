@@ -42,7 +42,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/faeb6ab3-32ea-4f34-8d0a-4547f84f6589)  
 ![image](https://github.com/user-attachments/assets/fe0bd4e8-c805-4e0d-a43b-8481a2008131)  
 ![image](https://github.com/user-attachments/assets/a397c76e-d42e-4d43-82c5-74bbf7cd42f8)  
-![image](https://github.com/user-attachments/assets/c09b27fb-66f3-4b3c-9f9b-33b781bdea9d)  
+![image](https://github.com/user-attachments/assets/db9b7ff7-ec84-423c-b286-1976b5496e1a)  
 
 ### Diagrama de comunicação
 ![image](https://github.com/user-attachments/assets/d2b61df8-3c9b-4b20-93d2-6c053007204e)  
