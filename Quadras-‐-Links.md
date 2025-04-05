@@ -30,7 +30,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 * Como um administrador, eu quero monitorar as avaliações e comentários dos usuários, para que eu possa identificar e resolver problemas.
 ## Visão Lógica
 ### Diagrama de classes
-![image](https://github.com/user-attachments/assets/065c04d8-6388-495c-8f97-0356765fe6aa)
+![image](https://github.com/user-attachments/assets/756ad35f-bd8d-41de-b419-eb3bc83dc2e1)
+
 
 ### Diagrama de estados
 ![image](https://github.com/user-attachments/assets/4045dd45-5596-4430-ae93-49a2f0ce7990)  
