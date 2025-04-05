@@ -36,8 +36,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ### Diagrama de estados
 ![image](https://github.com/user-attachments/assets/4045dd45-5596-4430-ae93-49a2f0ce7990)  
-![image](https://github.com/user-attachments/assets/6124569b-f9d1-454d-bcdf-e2ca6bc5a54f)  
-![image](https://github.com/user-attachments/assets/c41aaa4c-6a0c-43da-8ead-cfe1cc4bc457)  
+![image](https://github.com/user-attachments/assets/325f3d63-0769-4457-98cd-0f98fe011b93)  
 ![image](https://github.com/user-attachments/assets/a075c6c8-d44f-41b4-b766-4fd052f5ac8b)  
 
 ## Visão de processos
