@@ -51,7 +51,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/d2b61df8-3c9b-4b20-93d2-6c053007204e)  
 ![image](https://github.com/user-attachments/assets/a58bf2d9-f232-42d3-aabc-09af61ac7439)  
 ![image](https://github.com/user-attachments/assets/b0c893ac-9df5-44b1-9193-aa21dc238f87)  
-![image](https://github.com/user-attachments/assets/597f9635-abf7-4e58-9a0d-e30243e4bccb)  
+![image](https://github.com/user-attachments/assets/52e43d9a-bb9b-4f3b-a110-c275687825e7)  
 ![image](https://github.com/user-attachments/assets/dbb31388-f1d4-4984-a5f8-abea403c0fe4)  
 ![image](https://github.com/user-attachments/assets/eabf98ed-fb2b-4b53-86fd-70753052aa47)  
 
