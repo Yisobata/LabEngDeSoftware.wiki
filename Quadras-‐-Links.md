@@ -53,6 +53,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/b0c893ac-9df5-44b1-9193-aa21dc238f87)  
 ![image](https://github.com/user-attachments/assets/597f9635-abf7-4e58-9a0d-e30243e4bccb)  
 ![image](https://github.com/user-attachments/assets/15147cdb-d3cd-497d-aa95-53d050af5557)  
+![image](https://github.com/user-attachments/assets/499608ae-a8fa-405c-b0ff-ccbfa90cd852)  
 
 
 ### Diagrama de atividades
