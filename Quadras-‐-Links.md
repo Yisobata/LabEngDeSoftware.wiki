@@ -55,8 +55,12 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 
 ### Diagrama de atividades
-![image](https://github.com/user-attachments/assets/d80de307-6d5b-4d76-bedb-582b27ebdc64)
-![image](https://github.com/user-attachments/assets/5a736885-23d8-4bdc-850b-f679c2ca3830)
+![image](https://github.com/user-attachments/assets/dbd351ae-a843-43ab-80e0-7a085ec7a14c)  
+![image](https://github.com/user-attachments/assets/5299a738-9525-4667-9668-ab5210bef831)  
+![image](https://github.com/user-attachments/assets/f55719be-125e-4203-ad04-f499888bc52a)  
+![image](https://github.com/user-attachments/assets/225e2507-65d7-468f-b9a2-e3d878be106d)  
+![image](https://github.com/user-attachments/assets/7d414438-1c49-4681-8f5c-4926f85443ca)  
+
 
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes
