@@ -62,6 +62,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/f55719be-125e-4203-ad04-f499888bc52a)  
 ![image](https://github.com/user-attachments/assets/bea7fc03-1bd9-47a7-bc0f-2b2005624920)  
 ![image](https://github.com/user-attachments/assets/1e871601-07b8-428e-98e7-e9055e1ede4a)  
+![image](https://github.com/user-attachments/assets/4759c260-3097-467b-b3c0-785a762317b2)  
+
 
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes
