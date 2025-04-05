@@ -32,8 +32,9 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de classes
 ![image](https://github.com/user-attachments/assets/d363125c-73a0-4047-aba7-ddf7c9ef37d6)
 ### Diagrama de estados
-![image](https://github.com/user-attachments/assets/831f9be6-8fc5-43ad-ad7c-4254c27adfa4)
-![image](https://github.com/user-attachments/assets/c7faedc3-c0a1-49ca-a80c-f0cfd0b865b6)
+![image](https://github.com/user-attachments/assets/4045dd45-5596-4430-ae93-49a2f0ce7990)
+![image](https://github.com/user-attachments/assets/6124569b-f9d1-454d-bcdf-e2ca6bc5a54f)
+![image](https://github.com/user-attachments/assets/c41aaa4c-6a0c-43da-8ead-cfe1cc4bc457)
 ## Visão de processos
 ### Diagrama de sequência
 ![image](https://github.com/user-attachments/assets/837d6c5b-6eda-46ff-b7a7-de022613ee65)
