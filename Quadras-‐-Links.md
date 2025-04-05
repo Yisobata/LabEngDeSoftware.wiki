@@ -22,7 +22,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 # Arquitetura
 ## Cenário de Negócio
 ### Diagrama de caso de uso
-![WhatsApp Image 2025-04-03 at 19 45 18](https://github.com/user-attachments/assets/2bd7d979-6ab1-4c11-84d2-64e031cd7ebb)
+![image](https://github.com/user-attachments/assets/55f0489b-1514-4a48-ab49-8a0b748c1e66)
+
 ### Estórias do usuário
 * Como jogador de tênis, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
 * Como um jogador de futebol, eu quero filtrar quadras por tipo de piso e disponibilidade de horários, para que eu possa encontrar a quadra ideal para meu jogo
