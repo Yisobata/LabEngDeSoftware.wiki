@@ -93,7 +93,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ## Visão Física
 ### Diagrama de deployment
-![diagrama-de-deployment](https://github.com/user-attachments/assets/1a1dde45-ee27-466b-a60d-859e43b3d7eb)
+
 
 
 # Backlog do projeto
