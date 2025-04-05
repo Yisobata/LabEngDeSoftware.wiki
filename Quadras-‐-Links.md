@@ -40,6 +40,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/4045dd45-5596-4430-ae93-49a2f0ce7990)  
 ![image](https://github.com/user-attachments/assets/325f3d63-0769-4457-98cd-0f98fe011b93)  
 ![image](https://github.com/user-attachments/assets/a075c6c8-d44f-41b4-b766-4fd052f5ac8b)  
+![image](https://github.com/user-attachments/assets/9ce0e66f-23b5-4bd7-858f-2116bcbf3308)
+
 
 ## Visão de processos
 ### Diagrama de sequência
