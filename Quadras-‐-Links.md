@@ -46,8 +46,11 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/c09b27fb-66f3-4b3c-9f9b-33b781bdea9d)  
 
 ### Diagrama de comunicação
-![image](https://github.com/user-attachments/assets/0e841e42-6b40-4db2-8972-8fb17f772ed9)
-![image](https://github.com/user-attachments/assets/5ac985e2-5725-4cf5-bdab-3c8e70796505)
+![image](https://github.com/user-attachments/assets/d2b61df8-3c9b-4b20-93d2-6c053007204e)  
+![image](https://github.com/user-attachments/assets/a58bf2d9-f232-42d3-aabc-09af61ac7439)  
+![image](https://github.com/user-attachments/assets/b0c893ac-9df5-44b1-9193-aa21dc238f87)  
+![image](https://github.com/user-attachments/assets/597f9635-abf7-4e58-9a0d-e30243e4bccb)  
+
 
 ### Diagrama de atividades
 ![image](https://github.com/user-attachments/assets/d80de307-6d5b-4d76-bedb-582b27ebdc64)
