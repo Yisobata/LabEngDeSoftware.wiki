@@ -49,6 +49,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/ba3b68e7-1a5b-41fd-83b4-486b5a8a12a9)`
 ![image](https://github.com/user-attachments/assets/b206f18f-c8ea-49dd-a528-bbdfa9316964)
 ![image](https://github.com/user-attachments/assets/150375ff-9dde-4506-8a81-a435409c1657)
+![image](https://github.com/user-attachments/assets/3784b09f-834f-485a-8539-8ca02034e2d4)
 
 
 ### Diagrama de comunicação
