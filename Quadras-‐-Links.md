@@ -35,6 +35,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/4045dd45-5596-4430-ae93-49a2f0ce7990)  
 ![image](https://github.com/user-attachments/assets/6124569b-f9d1-454d-bcdf-e2ca6bc5a54f)  
 ![image](https://github.com/user-attachments/assets/c41aaa4c-6a0c-43da-8ead-cfe1cc4bc457)  
+![image](https://github.com/user-attachments/assets/a075c6c8-d44f-41b4-b766-4fd052f5ac8b)  
+
 ## Visão de processos
 ### Diagrama de sequência
 ![image](https://github.com/user-attachments/assets/ac65d6d8-36c5-4811-be9e-9622c9ba147f)  
@@ -53,6 +55,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de atividades
 ![image](https://github.com/user-attachments/assets/d80de307-6d5b-4d76-bedb-582b27ebdc64)
 ![image](https://github.com/user-attachments/assets/5a736885-23d8-4bdc-850b-f679c2ca3830)
+
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes
 ![image](https://github.com/user-attachments/assets/9995440c-115a-49a0-ac68-139e0b9650f9)
