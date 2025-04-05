@@ -42,11 +42,14 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ## Visão de processos
 ### Diagrama de sequência
-![image](https://github.com/user-attachments/assets/ac65d6d8-36c5-4811-be9e-9622c9ba147f)  
-![image](https://github.com/user-attachments/assets/a6ce2533-90ee-4b67-b0b6-9fe9122c8d2e)  
-![image](https://github.com/user-attachments/assets/faeb6ab3-32ea-4f34-8d0a-4547f84f6589)  
-![image](https://github.com/user-attachments/assets/a397c76e-d42e-4d43-82c5-74bbf7cd42f8)  
-![image](https://github.com/user-attachments/assets/db9b7ff7-ec84-423c-b286-1976b5496e1a)  
+![image](https://github.com/user-attachments/assets/38aa11e9-ca25-46d9-ab51-0fca0866872d)  
+![image](https://github.com/user-attachments/assets/abee48ca-aaa6-45dd-be13-279ca04f1f54)
+![image](https://github.com/user-attachments/assets/97337e02-53e9-45a4-97e4-f88aef5b8b48) 
+![image](https://github.com/user-attachments/assets/cb66461c-aed2-466d-bd5d-82c80cf7e41d) 
+![image](https://github.com/user-attachments/assets/ba3b68e7-1a5b-41fd-83b4-486b5a8a12a9)`
+![image](https://github.com/user-attachments/assets/b206f18f-c8ea-49dd-a528-bbdfa9316964)
+![image](https://github.com/user-attachments/assets/150375ff-9dde-4506-8a81-a435409c1657)
+
 
 ### Diagrama de comunicação
 ![image](https://github.com/user-attachments/assets/d2b61df8-3c9b-4b20-93d2-6c053007204e)  
