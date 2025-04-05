@@ -58,9 +58,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/dbd351ae-a843-43ab-80e0-7a085ec7a14c)  
 ![image](https://github.com/user-attachments/assets/5299a738-9525-4667-9668-ab5210bef831)  
 ![image](https://github.com/user-attachments/assets/f55719be-125e-4203-ad04-f499888bc52a)  
-![image](https://github.com/user-attachments/assets/225e2507-65d7-468f-b9a2-e3d878be106d)  
-![image](https://github.com/user-attachments/assets/7d414438-1c49-4681-8f5c-4926f85443ca)  
-
+![image](https://github.com/user-attachments/assets/bea7fc03-1bd9-47a7-bc0f-2b2005624920)  
+![image](https://github.com/user-attachments/assets/1e871601-07b8-428e-98e7-e9055e1ede4a)  
 
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes
