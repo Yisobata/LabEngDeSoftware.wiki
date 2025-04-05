@@ -91,7 +91,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ## Visão Física
 ### Diagrama de deployment
-![image](https://github.com/user-attachments/assets/fcc970c6-fed5-419c-b596-32b418aa817d)
+![diagrama-de-deployment](https://github.com/user-attachments/assets/1a1dde45-ee27-466b-a60d-859e43b3d7eb)
+
 
 # Backlog do projeto
 https://mackenzista-team-ufa63xg6.atlassian.net/jira/software/projects/LEDS/boards/2/backlog?atlOrigin=eyJpIjoiMmQxZWVkYTM1Y2I3NGVhYzgyNWIzNjY4ZDc1NmJlMzMiLCJwIjoiaiJ9
