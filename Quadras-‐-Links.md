@@ -40,7 +40,6 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/ac65d6d8-36c5-4811-be9e-9622c9ba147f)  
 ![image](https://github.com/user-attachments/assets/a6ce2533-90ee-4b67-b0b6-9fe9122c8d2e)  
 ![image](https://github.com/user-attachments/assets/faeb6ab3-32ea-4f34-8d0a-4547f84f6589)  
-![image](https://github.com/user-attachments/assets/fe0bd4e8-c805-4e0d-a43b-8481a2008131)  
 ![image](https://github.com/user-attachments/assets/a397c76e-d42e-4d43-82c5-74bbf7cd42f8)  
 ![image](https://github.com/user-attachments/assets/db9b7ff7-ec84-423c-b286-1976b5496e1a)  
 
