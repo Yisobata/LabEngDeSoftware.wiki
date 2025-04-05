@@ -39,12 +39,12 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ### Diagrama de sequência
 ![image](https://github.com/user-attachments/assets/ac65d6d8-36c5-4811-be9e-9622c9ba147f)  
 ![image](https://github.com/user-attachments/assets/a6ce2533-90ee-4b67-b0b6-9fe9122c8d2e)  
-
+![image](https://github.com/user-attachments/assets/faeb6ab3-32ea-4f34-8d0a-4547f84f6589)  
+![image](https://github.com/user-attachments/assets/fe0bd4e8-c805-4e0d-a43b-8481a2008131)  
 ### Diagrama de comunicação
 ![image](https://github.com/user-attachments/assets/0e841e42-6b40-4db2-8972-8fb17f772ed9)
 ![image](https://github.com/user-attachments/assets/5ac985e2-5725-4cf5-bdab-3c8e70796505)
-![image](https://github.com/user-attachments/assets/faeb6ab3-32ea-4f34-8d0a-4547f84f6589)  
-![image](https://github.com/user-attachments/assets/fe0bd4e8-c805-4e0d-a43b-8481a2008131)  
+
 ### Diagrama de atividades
 ![image](https://github.com/user-attachments/assets/d80de307-6d5b-4d76-bedb-582b27ebdc64)
 ![image](https://github.com/user-attachments/assets/5a736885-23d8-4bdc-850b-f679c2ca3830)
