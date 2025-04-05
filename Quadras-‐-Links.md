@@ -31,7 +31,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 * Como um administrador, eu quero monitorar as avaliações e comentários dos usuários, para que eu possa identificar e resolver problemas.
 ## Visão Lógica
 ### Diagrama de classes
-![image](https://github.com/user-attachments/assets/13a3b92a-fcf6-486c-9bac-a889b6a7bb7a)
+![image](https://github.com/user-attachments/assets/64ced4ea-05f8-4644-858f-212daea7d4d2)
+
 
 
 
