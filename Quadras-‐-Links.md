@@ -68,6 +68,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/bea7fc03-1bd9-47a7-bc0f-2b2005624920)  
 ![image](https://github.com/user-attachments/assets/1e871601-07b8-428e-98e7-e9055e1ede4a)  
 ![image](https://github.com/user-attachments/assets/4759c260-3097-467b-b3c0-785a762317b2)  
+![image](https://github.com/user-attachments/assets/b5f47b9b-036e-462f-8727-8dabe0633db9)  
 
 
 ## Visão de Desenvolvimento
