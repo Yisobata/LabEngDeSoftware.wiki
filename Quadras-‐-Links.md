@@ -84,12 +84,10 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 
 ### Diagrama de componentes
-![image](https://github.com/user-attachments/assets/48f3f0dd-9cec-4ac7-8ac8-7e72dca3e22d)
+![image](https://github.com/user-attachments/assets/ae697aa7-513d-4b71-aae2-fe95b745dbef)
 
 
-*Diagrama de componentes do sistema de reserva*
 
-![image](https://github.com/user-attachments/assets/282bdeba-afc9-4a63-a032-b0b07f43358f)
 
 *Diagrama de componentes do sistema de Matchmaking (Encontrar uma partida)*
 
