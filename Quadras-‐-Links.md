@@ -79,7 +79,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 
 ## Visão de Desenvolvimento
-### Diagrama de pacotes
+### Diagrama de pacotes (abrir em nova guia para dar zoom)
 ![diagrama-de-pacotes](https://github.com/user-attachments/assets/dd22b3e5-ac6f-4e0e-9e90-d3265260158f)
 
 
