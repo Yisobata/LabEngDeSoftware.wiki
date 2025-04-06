@@ -93,6 +93,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ## Visão Física
 ### Diagrama de deployment
+![WhatsApp Image 2025-04-05 at 23 59 15_502f6b45](https://github.com/user-attachments/assets/dfcc397e-5e10-40a0-80f2-29e072351e22)
 
 
 
