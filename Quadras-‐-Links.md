@@ -25,10 +25,12 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 ![image](https://github.com/user-attachments/assets/55f0489b-1514-4a48-ab49-8a0b748c1e66)
 
 ### Estórias do usuário
-* Como jogador de tênis, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
-* Como um jogador de futebol, eu quero filtrar quadras por tipo de piso e disponibilidade de horários, para que eu possa encontrar a quadra ideal para meu jogo
+* Como capitão, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
+* Como capitão, eu quero filtrar quadras por tipo de piso e disponibilidade de horários, para que eu possa encontrar a quadra ideal para meu jogo
+* Como jogador, eu quero convidar amigos para jogar comigo.
+* Como proprietario, eu quero poder gerenciar a disponibilidade de minhas quadras.
 * Como um proprietário de quadra, eu quero cadastra a minha quadra, fornecendo informações como localização, tipo de esporte e preço, para que eu possa disponibilizá-la para locação.
-* Como um administrador, eu quero monitorar as avaliações e comentários dos usuários, para que eu possa identificar e resolver problemas.
+* 
 ## Visão Lógica
 ### Diagrama de classes
 ![image](https://github.com/user-attachments/assets/64ced4ea-05f8-4644-858f-212daea7d4d2)
