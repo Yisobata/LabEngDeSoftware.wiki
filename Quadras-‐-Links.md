@@ -80,7 +80,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ## Visão de Desenvolvimento
 ### Diagrama de pacotes (abrir em nova guia para dar zoom)
-![diagrama-de-pacotes](https://github.com/user-attachments/assets/dd22b3e5-ac6f-4e0e-9e90-d3265260158f)
+![image](https://github.com/user-attachments/assets/6b0dcb24-70a8-4b23-8d0c-4d528ad2fb46)
+
 
 
 ### Diagrama de componentes
@@ -93,7 +94,8 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 ## Visão Física
 ### Diagrama de deployment
-![WhatsApp Image 2025-04-05 at 23 59 15_502f6b45](https://github.com/user-attachments/assets/dfcc397e-5e10-40a0-80f2-29e072351e22)
+![image](https://github.com/user-attachments/assets/ad41e9c7-86d9-42b6-b281-6cd6251e1166)
+
 
 
 
