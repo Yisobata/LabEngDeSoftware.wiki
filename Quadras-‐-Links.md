@@ -1,10 +1,4 @@
 # Time
-Nome: Gabriel Shihao Chen Yin 
-RA: 10408981
-
-Nome: Enrico Najjar Galdeano
-RA: 10402924
-
 Nome: Luiz felipe Isobata Yoshiassu
 RA: 10310450
 
@@ -105,3 +99,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 # Backlog do projeto
 https://mackenzista-team-ufa63xg6.atlassian.net/jira/software/projects/LEDS/boards/2/backlog?atlOrigin=eyJpIjoiMmQxZWVkYTM1Y2I3NGVhYzgyNWIzNjY4ZDc1NmJlMzMiLCJwIjoiaiJ9
+
+# Link Sprint 1
+
+https://youtu.be/o8NWs1eo8NY
